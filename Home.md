@@ -17,7 +17,8 @@ It can be used for calculationg the nominal bit time and data bit time. However,
 * DSJW[3:0]: Synchronization jump width (valid values are 0 to 15.)
 
 **Attention** because this calculation tool is for the ST HAL  (FDCAN HAL module driver), the result value have to be set through the HAL_FDCAN_Init() function, and this is the reason why in my excel tool I am starting from 1 and not 0 for the parameter values.  
-see some code excerpt from the HAL_FDCAN_Init() function:`   hfdcan->Instance->DBTP = ((((uint32_t)hfdcan->Init.DataSyncJumpWidth - 1U) << FDCAN_DBTP_DSJW_Pos)  | \
+see some code excerpt from the HAL_FDCAN_Init() function:
+`   hfdcan->Instance->DBTP = ((((uint32_t)hfdcan->Init.DataSyncJumpWidth - 1U) << FDCAN_DBTP_DSJW_Pos)  | \
                               (((uint32_t)hfdcan->Init.DataTimeSeg1 - 1U) << FDCAN_DBTP_DTSEG1_Pos)     | \
                               (((uint32_t)hfdcan->Init.DataTimeSeg2 - 1U) << FDCAN_DBTP_DTSEG2_Pos)     | \
                               (((uint32_t)hfdcan->Init.DataPrescaler - 1U) << FDCAN_DBTP_DBRP_Pos));`
