@@ -1,0 +1,19 @@
+Welcome to the fdcanBitrateCalculatorSTM32G4 wiki!
+
+# FDCAN Bitrate calculations
+This tool will help you to calculate the FDCAN bitrates for STM32 family.
+
+It can be used for calculationg the nominal bit time and data bit time. However, you need to be careful what you want to calculate because the maximum values of some parameters are different.
+
+## nominal bit time parameter range
+* NBRP[8:0]: Bit rate prescaler  (Valid values are 0 to 511.) In the Excelsheet I am using  1 to 512 (faktor, prescaler)
+* NTSEG1[7:0]: Nominal time segment before sample point. (Valid values are 0 to 255). In the Excelsheet I am using  1 to 256
+* NTSEG2[6:0]: Nominal time segment after sample point. (Valid values are 0 to 127). In the Excelsheet I am using  1 to 128
+* NSJW[6:0]: Nominal (re)synchronization jump width (Valid values are 0 to 127.) In the Excelsheet I am using  1 to 128
+## data bit time parameter range
+* DBRP[4:0]: Data bit rate prescaler ( Valid values are 0 to 31). In the Excelsheet I am using 1 to 32
+* DTSEG1[4:0]: Data time segment before sample point (Valid values are 0 to 31). In the Excelsheet I am using 1 to 32
+* DTSEG2[3:0]: Data time segment after sample point (Valid values are 0 to 15.)
+* DSJW[3:0]: Synchronization jump width (valid values are 0 to 15.)
+
+
