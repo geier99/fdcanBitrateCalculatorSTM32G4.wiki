@@ -1,7 +1,7 @@
 Welcome to the fdcanBitrateCalculatorSTM32G4 wiki!
 
 # FDCAN Bitrate calculations
-This tool will help you to calculate the FDCAN bitrates for STM32 family.
+This tool will help you to calculate the FDCAN bitrates for STM32 family und using STM32CubeIDE (STM32CubeMX)
 
 It can be used for calculationg the nominal bit time and data bit time. However, you need to be careful what you want to calculate because the maximum values of some parameters are different.
 
