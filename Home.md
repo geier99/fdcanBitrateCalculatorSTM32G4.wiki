@@ -13,8 +13,8 @@ It can be used for calculationg the nominal bit time and data bit time. However,
 ## data bit time parameter range
 * DBRP[4:0]: Data bit rate prescaler ( Valid values are 0 to 31). In the Excelsheet I am using 1 to 32
 * DTSEG1[4:0]: Data time segment before sample point (Valid values are 0 to 31). In the Excelsheet I am using 1 to 32
-* DTSEG2[3:0]: Data time segment after sample point (Valid values are 0 to 15.)
-* DSJW[3:0]: Synchronization jump width (valid values are 0 to 15.)
+* DTSEG2[3:0]: Data time segment after sample point (Valid values are 0 to 15.) In the Excelsheet I am using 1 to 16
+* DSJW[3:0]: Synchronization jump width (valid values are 0 to 15.) In the Excelsheet I am using 1 to 16
 
 **Attention** because this calculation tool is for the ST HAL  (FDCAN HAL module driver), the result value have to be set through the HAL_FDCAN_Init() function, and this is the reason why in my excel tool I am starting from 1 and not 0 for the parameter values.  
 see some code excerpt from the HAL_FDCAN_Init() function:
